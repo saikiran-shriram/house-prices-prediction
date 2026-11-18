@@ -92,8 +92,3 @@ The final tuned Random Forest model was retrained using the complete training da
 
 This project demonstrates how machine learning regression algorithms can be used to predict house sale prices. Through data cleaning, exploratory analysis, model comparison, and hyperparameter tuning, the Random Forest Regressor achieved the best overall performance. Feature importance analysis highlighted overall material and finish quality and above-ground living area as major factors influencing house prices.
 
-## Author
-
-**Sai Shriram**
-
-GitHub: [saikiran-shriram](https://github.com/saikiran-shriram)
